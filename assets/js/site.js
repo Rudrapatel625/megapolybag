@@ -169,7 +169,6 @@
     btn.setAttribute('aria-label', 'Back to top');
     btn.setAttribute('type', 'button');
     btn.innerHTML = '&#8593;';
-    btn.style.cssText = 'display:none;position:fixed;bottom:92px;right:24px;z-index:9998;width:44px;height:44px;border-radius:10px;background:#0b2545;color:#fb923c;border:1.5px solid #e06319;font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 6px 16px rgba(11,37,69,0.28);transition:opacity 0.25s,transform 0.2s;';
     document.body.appendChild(btn);
 
     btn.addEventListener('click', function () {
@@ -178,11 +177,9 @@
 
     window.addEventListener('scroll', function () {
       if (window.scrollY > 320) {
-        btn.style.display = 'flex';
-        btn.style.alignItems = 'center';
-        btn.style.justifyContent = 'center';
+        btn.classList.add('visible');
       } else {
-        btn.style.display = 'none';
+        btn.classList.remove('visible');
       }
     }, { passive: true });
   }
