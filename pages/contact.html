@@ -58,48 +58,48 @@
   </script>
 
   <style>
-    .contact-hero { background: linear-gradient(135deg, #0d2d62 0%, #0057b8 100%); padding: 58px 24px; text-align: center; color: #ffffff; }
-    .contact-hero h1 { font-size: 36px; color: #ffa13b; font-weight: 900; margin-bottom: 12px; }
-    .contact-hero p { font-size: 16px; color: #e2ecf8; max-width: 680px; margin: 0 auto; line-height: 1.75; }
+    .contact-hero { background: linear-gradient(135deg, #07162c 0%, #0b2545 60%, #113561 100%); border-bottom: 4px solid #e06319; padding: 54px 24px; text-align: center; color: #ffffff; }
+    .contact-hero h1 { font-size: 36px; color: #ffffff; font-weight: 900; margin-bottom: 12px; }
+    .contact-hero p { font-size: 16px; color: #cbd5e1; max-width: 680px; margin: 0 auto; line-height: 1.75; }
 
-    .contact-section { padding: 56px 24px; background: #f5f7fb; }
-    .contact-inner { max-width: 1120px; margin: 0 auto; display: flex; gap: 36px; flex-wrap: wrap; align-items: flex-start; }
+    .contact-section { padding: 56px 24px; background: #f8fafc; }
+    .contact-inner { max-width: 1180px; margin: 0 auto; display: flex; gap: 36px; flex-wrap: wrap; align-items: flex-start; }
 
-    .contact-form-box { flex: 1.25; min-width: 300px; background: #ffffff; border: 1px solid #dce3ed; border-radius: 12px; padding: 34px; box-shadow: 0 6px 22px rgba(13, 45, 98, 0.07); }
-    .contact-form-box h2 { font-size: 22px; color: #0d2d62; font-weight: 800; margin-bottom: 22px; padding-bottom: 10px; border-bottom: 3px solid #f08b23; display: inline-block; }
+    .contact-form-box { flex: 1.25; min-width: 300px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 34px; box-shadow: 0 8px 24px rgba(11, 37, 69, 0.06); }
+    .contact-form-box h2 { font-size: 22px; color: #0b2545; font-weight: 800; margin-bottom: 22px; padding-bottom: 10px; border-bottom: 3px solid #e06319; display: inline-block; }
 
     .form-row { display: flex; gap: 16px; }
     .form-row .form-group { flex: 1; }
     .form-group { margin-bottom: 18px; }
-    .form-group label { display: block; font-size: 13.5px; font-weight: 700; color: #0d2d62; margin-bottom: 6px; }
+    .form-group label { display: block; font-size: 13.5px; font-weight: 700; color: #0b2545; margin-bottom: 6px; }
     .form-group input, .form-group select, .form-group textarea {
-      width: 100%; padding: 12px 14px; border: 1.5px solid #d5deea; border-radius: 8px;
-      font-size: 15px; background: #fafbfc; color: #1f2937; font-family: inherit;
+      width: 100%; padding: 12px 14px; border: 1.5px solid #cbd5e1; border-radius: 8px;
+      font-size: 15px; background: #ffffff; color: #1e293b; font-family: inherit;
     }
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #f08b23; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #e06319; }
     .form-group textarea { resize: vertical; min-height: 115px; }
 
-    .btn-submit { background: #0d2d62; color: #ffffff; border: none; padding: 15px; width: 100%; font-size: 15px; font-weight: 800; border-radius: 8px; cursor: pointer; text-transform: uppercase; letter-spacing: 0.8px; transition: background 0.25s; }
-    .btn-submit:hover { background: #f08b23; }
+    .btn-submit { background: #e06319; color: #ffffff; border: none; padding: 15px; width: 100%; font-size: 15px; font-weight: 800; border-radius: 8px; cursor: pointer; text-transform: uppercase; letter-spacing: 0.6px; transition: background 0.2s; }
+    .btn-submit:hover { background: #0b2545; }
 
     .form-success { display: none; background: #e8f5e9; border: 1.5px solid #81c784; border-radius: 8px; padding: 18px; text-align: center; margin-top: 16px; }
     .form-success h3 { color: #1b5e20; font-size: 17px; margin-bottom: 6px; }
-    .form-success p { color: #374151; font-size: 13.5px; margin: 0; }
+    .form-success p { color: #334155; font-size: 13.5px; margin: 0; }
 
     .contact-info-box { flex: 0.85; min-width: 280px; display: flex; flex-direction: column; gap: 20px; }
-    .contact-card { background: #ffffff; border: 1px solid #dce3ed; border-radius: 12px; padding: 26px; box-shadow: 0 6px 22px rgba(13, 45, 98, 0.07); }
-    .contact-card h3 { font-size: 17px; color: #0d2d62; font-weight: 800; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid #f08b23; }
+    .contact-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 26px; box-shadow: 0 8px 24px rgba(11, 37, 69, 0.06); }
+    .contact-card h3 { font-size: 17px; color: #0b2545; font-weight: 800; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid #e06319; }
 
-    .contact-item { margin-bottom: 14px; font-size: 14px; color: #374151; line-height: 1.6; }
-    .contact-item strong { display: block; color: #0d2d62; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.5px; }
-    .contact-item a { color: #0057b8; text-decoration: none; font-weight: 700; }
-    .contact-item a:hover { color: #f08b23; text-decoration: underline; }
+    .contact-item { margin-bottom: 14px; font-size: 14px; color: #334155; line-height: 1.6; }
+    .contact-item strong { display: block; color: #0b2545; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .contact-item a { color: #1353a3; text-decoration: none; font-weight: 700; }
+    .contact-item a:hover { color: #e06319; text-decoration: underline; }
 
-    .btn-wa-big { display: flex; align-items: center; justify-content: center; gap: 10px; background: #16833f; color: #ffffff; padding: 14px; border-radius: 8px; text-decoration: none; font-size: 15px; font-weight: 800; margin-top: 10px; }
-    .btn-wa-big:hover { background: #1a9e4a; }
+    .btn-wa-big { display: flex; align-items: center; justify-content: center; gap: 10px; background: #0f7b3f; color: #ffffff; padding: 14px; border-radius: 8px; text-decoration: none; font-size: 15px; font-weight: 800; margin-top: 10px; }
+    .btn-wa-big:hover { background: #14964e; }
 
-    .btn-calc-card { display: block; background: #0d2d62; color: #ffa13b; text-align: center; padding: 13px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: 800; margin-top: 10px; }
-    .btn-calc-card:hover { background: #f08b23; color: #ffffff; }
+    .btn-calc-card { display: block; background: #0b2545; color: #ffffff; text-align: center; padding: 13px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: 800; margin-top: 10px; }
+    .btn-calc-card:hover { background: #e06319; color: #ffffff; }
 
     @media (max-width: 768px) {
       .contact-hero h1 { font-size: 26px; }
@@ -222,7 +222,7 @@
             <h3>Request a Free Sample Batch</h3>
             <p style="font-size:14px;color:#4b5563;line-height:1.65;">Test our virgin PP woven and BOPP laminated bags on your own filling machine before confirming a bulk order.</p>
             <a href="/blog/pp-woven-bag-buyers-guide.html" class="btn-calc-card">Read Buyer's Guide</a>
-            <a href="/products/" class="btn-calc-card" style="background:#f08b23;color:#fff;">Browse All 12 Bag Types</a>
+            <a href="/products/" class="btn-calc-card" style="background:#e06319;color:#fff;">Browse All 12 Bag Types</a>
           </div>
         </aside>
       </div>

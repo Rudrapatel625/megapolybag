@@ -1,6 +1,6 @@
 /* ================================================ */
 /* MEGA POLYBAG - assets/js/site.js                 */
-/* Component loader, FAQ accordion, slider, UX      */
+/* Component loader, showcase slider, filters, FAQ  */
 /* ================================================ */
 
 (function () {
@@ -38,7 +38,7 @@
 
         document.querySelectorAll('.faq-answer').forEach(function (a) {
           a.style.maxHeight = '0px';
-          a.style.padding = '0 20px';
+          a.style.padding = '0 22px';
         });
 
         document.querySelectorAll('.faq-icon').forEach(function (i) {
@@ -51,8 +51,8 @@
         });
 
         if (!isOpen && answer) {
-          answer.style.maxHeight = answer.scrollHeight + 36 + 'px';
-          answer.style.padding = '15px 20px';
+          answer.style.maxHeight = answer.scrollHeight + 40 + 'px';
+          answer.style.padding = '16px 22px';
           if (icon) icon.textContent = '-';
           btn.classList.add('active');
           btn.setAttribute('aria-expanded', 'true');
@@ -64,8 +64,9 @@
   function initSlider() {
     var slides = document.querySelectorAll('.slide');
     var dots = document.querySelectorAll('.dot');
+    var thumbs = document.querySelectorAll('.hero-thumb-btn');
     var titleEl = document.getElementById('slideTitle');
-    var sliderEl = document.querySelector('.hero-slider');
+    var sliderEl = document.querySelector('.hero-showcase-card');
     if (!slides.length) return;
 
     var current = 0;
@@ -80,11 +81,13 @@
     function goTo(n) {
       slides[current].classList.remove('active');
       if (dots[current]) dots[current].classList.remove('active');
+      if (thumbs[current]) thumbs[current].classList.remove('active');
 
       current = (n + slides.length) % slides.length;
 
       slides[current].classList.add('active');
       if (dots[current]) dots[current].classList.add('active');
+      if (thumbs[current]) thumbs[current].classList.add('active');
       if (titleEl) titleEl.textContent = titles[current];
     }
 
@@ -92,7 +95,7 @@
       stopAuto();
       interval = setInterval(function () {
         goTo(current + 1);
-      }, 3800);
+      }, 4200);
     }
 
     function stopAuto() {
@@ -102,6 +105,12 @@
     window.goToSlide = function (n) {
       stopAuto();
       goTo(n);
+      startAuto();
+    };
+
+    window.stepSlide = function (delta) {
+      stopAuto();
+      goTo(current + delta);
       startAuto();
     };
 
@@ -131,13 +140,36 @@
     startAuto();
   }
 
+  function initProductFilters() {
+    var filterBtns = document.querySelectorAll('.filter-pill');
+    var cards = document.querySelectorAll('.product-grid .product-card[data-cat]');
+    if (!filterBtns.length || !cards.length) return;
+
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var targetCat = btn.getAttribute('data-filter');
+        filterBtns.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+
+        cards.forEach(function (card) {
+          var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
+          if (targetCat === 'all' || cats.indexOf(targetCat) !== -1) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  }
+
   function initBackToTop() {
     var btn = document.createElement('button');
     btn.className = 'back-to-top';
     btn.setAttribute('aria-label', 'Back to top');
     btn.setAttribute('type', 'button');
     btn.innerHTML = '&#8593;';
-    btn.style.cssText = 'display:none;position:fixed;bottom:90px;right:24px;z-index:9998;width:44px;height:44px;border-radius:50%;background:#0d2d62;color:#ffa13b;border:2px solid #f08b23;font-size:20px;cursor:pointer;box-shadow:0 4px 12px rgba(13,45,98,0.28);transition:opacity 0.25s,transform 0.25s;';
+    btn.style.cssText = 'display:none;position:fixed;bottom:92px;right:24px;z-index:9998;width:44px;height:44px;border-radius:10px;background:#0b2545;color:#fb923c;border:1.5px solid #e06319;font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 6px 16px rgba(11,37,69,0.28);transition:opacity 0.25s,transform 0.2s;';
     document.body.appendChild(btn);
 
     btn.addEventListener('click', function () {
@@ -160,5 +192,6 @@
   loadComponent('/components/footer.html', 'footer-placeholder');
   initFaq();
   initSlider();
+  initProductFilters();
   initBackToTop();
 })();

@@ -33,14 +33,11 @@
   </script>
 
   <style>
-    .industries-page { padding: 54px 50px; background: #f5f7fb; }
-    .industries-page-heading { text-align: center; margin-bottom: 40px; }
-    .industries-page-heading h1 { font-size: 34px; color: #0d2d62; font-weight: 900; margin-bottom: 12px; }
-    .industries-page-heading p { font-size: 16px; color: #4b5563; max-width: 740px; margin: 0 auto; line-height: 1.75; }
-    .industries-full-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1200px; margin: 0 auto; }
-    .ind-link { font-size: 13px; color: #a84e00; font-weight: 800; display: inline-block; margin-top: 10px; text-transform: uppercase; }
-    @media (max-width: 900px) { .industries-full-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 600px) { .industries-full-grid { grid-template-columns: 1fr; } .industries-page { padding: 30px 16px; } .industries-page-heading h1 { font-size: 25px; } }
+    .industries-hero { background: linear-gradient(135deg, #07162c 0%, #0b2545 60%, #113561 100%); color: #ffffff; padding: 48px 24px; border-bottom: 4px solid #e06319; text-align: center; }
+    .industries-hero h1 { font-size: 34px; color: #ffffff; font-weight: 900; margin-bottom: 12px; }
+    .industries-hero p { font-size: 16px; color: #cbd5e1; max-width: 720px; margin: 0 auto; line-height: 1.75; }
+    .industries-page { padding: 54px 24px; background: #f8fafc; }
+    @media (max-width: 640px) { .industries-page { padding: 34px 16px; } .industries-hero h1 { font-size: 25px; } }
   </style>
 </head>
 <body>
@@ -53,64 +50,65 @@
       <span class="current">Industries We Serve</span>
     </nav>
 
-    <section class="industries-page">
-      <div class="industries-page-heading">
-        <h1>Industries We Serve</h1>
-        <p>Every product has unique density, moisture sensitivity, and handling demands. Select your industry to explore our engineered PP woven and BOPP bag solutions.</p>
-      </div>
+    <section class="industries-hero">
+      <span class="section-eyebrow" style="color:#fb923c;">Sector Packaging</span>
+      <h1>Industries We Serve</h1>
+      <p>Every product has unique density, moisture sensitivity, and handling demands. Select your sector below to explore our engineered PP woven and BOPP bag solutions.</p>
+    </section>
 
-      <div class="industries-full-grid">
-        <a href="/industries/agriculture-fertilizer-packaging.html" class="industry-card">
-          <div class="industry-img-box"><img src="/assets/images/industries/agriculture-fertilizer.webp" alt="Agriculture and Fertilizer Packaging Bags" width="370" height="202" loading="eager" decoding="async"><div class="industry-overlay">View Solutions</div></div>
-          <div class="industry-info">
+    <section class="industries-page">
+      <div class="industry-split-grid">
+        <a href="/industries/agriculture-fertilizer-packaging.html" class="industry-split-card">
+          <div class="industry-split-img"><img src="/assets/images/industries/agriculture-fertilizer.webp" alt="Agriculture and Fertilizer Packaging Bags" width="370" height="202" loading="eager" decoding="async"></div>
+          <div class="industry-split-body">
             <h3>Agriculture &amp; Fertilizer</h3>
             <p>Moisture-proof LDPE-lined and BOPP laminated sacks for NPK fertilizers, urea, compost, and hybrid seeds.</p>
-            <span class="ind-link">Explore Specifications &rarr;</span>
+            <span class="industry-split-link">Explore Specifications &rarr;</span>
           </div>
         </a>
 
-        <a href="/industries/rice-food-grain-packaging.html" class="industry-card">
-          <div class="industry-img-box"><img src="/assets/images/industries/rice-food-grain.webp" alt="Rice and Food Grain Packaging Bags" width="370" height="326" loading="lazy" decoding="async"><div class="industry-overlay">View Solutions</div></div>
-          <div class="industry-info">
+        <a href="/industries/rice-food-grain-packaging.html" class="industry-split-card">
+          <div class="industry-split-img"><img src="/assets/images/industries/rice-food-grain.webp" alt="Rice and Food Grain Packaging Bags" width="370" height="326" loading="lazy" decoding="async"></div>
+          <div class="industry-split-body">
             <h3>Rice &amp; Food Grains</h3>
             <p>Odor-free 100% virgin food-grade PP bags and glossy 8-color BOPP packs for rice mills, atta, and sugar brands.</p>
-            <span class="ind-link">Explore Specifications &rarr;</span>
+            <span class="industry-split-link">Explore Specifications &rarr;</span>
           </div>
         </a>
 
-        <a href="/industries/cement-construction-packaging.html" class="industry-card">
-          <div class="industry-img-box"><img src="/assets/images/industries/cement-construction.webp" alt="Cement and Construction Packaging Bags" width="370" height="202" loading="lazy" decoding="async"><div class="industry-overlay">View Solutions</div></div>
-          <div class="industry-info">
+        <a href="/industries/cement-construction-packaging.html" class="industry-split-card">
+          <div class="industry-split-img"><img src="/assets/images/industries/cement-construction.webp" alt="Cement and Construction Packaging Bags" width="370" height="202" loading="lazy" decoding="async"></div>
+          <div class="industry-split-body">
             <h3>Cement &amp; Construction</h3>
             <p>Auto-fill PP valve bags, BOPP tile adhesive bags, wall putty sacks, and rugged UV-stabilized sand bags.</p>
-            <span class="ind-link">Explore Specifications &rarr;</span>
+            <span class="industry-split-link">Explore Specifications &rarr;</span>
           </div>
         </a>
 
-        <a href="/industries/animal-feed-packaging.html" class="industry-card">
-          <div class="industry-img-box"><img src="/assets/images/industries/animal-feed.webp" alt="Animal and Cattle Feed Packaging Bags" width="370" height="253" loading="lazy" decoding="async"><div class="industry-overlay">View Solutions</div></div>
-          <div class="industry-info">
+        <a href="/industries/animal-feed-packaging.html" class="industry-split-card">
+          <div class="industry-split-img"><img src="/assets/images/industries/animal-feed.webp" alt="Animal and Cattle Feed Packaging Bags" width="370" height="253" loading="lazy" decoding="async"></div>
+          <div class="industry-split-body">
             <h3>Animal &amp; Cattle Feed</h3>
             <p>High-strength 25kg–50kg woven and BOPP feed bags designed to withstand stacking and rough rural logistics.</p>
-            <span class="ind-link">Explore Specifications &rarr;</span>
+            <span class="industry-split-link">Explore Specifications &rarr;</span>
           </div>
         </a>
 
-        <a href="/industries/chemical-mineral-packaging.html" class="industry-card">
-          <div class="industry-img-box"><img src="/assets/images/industries/chemical-mineral.webp" alt="Chemical Ceramic and Mineral Powder Bags" width="370" height="247" loading="lazy" decoding="async"><div class="industry-overlay">View Solutions</div></div>
-          <div class="industry-info">
+        <a href="/industries/chemical-mineral-packaging.html" class="industry-split-card">
+          <div class="industry-split-img"><img src="/assets/images/industries/chemical-mineral.webp" alt="Chemical Ceramic and Mineral Powder Bags" width="370" height="247" loading="lazy" decoding="async"></div>
+          <div class="industry-split-body">
             <h3>Chemicals, Ceramics &amp; Minerals</h3>
             <p>Tightly woven high-mesh bags with inner liners for Morbi ceramic raw materials, powders, and industrial chemicals.</p>
-            <span class="ind-link">Explore Specifications &rarr;</span>
+            <span class="industry-split-link">Explore Specifications &rarr;</span>
           </div>
         </a>
 
-        <a href="/industries/retail-shopping-packaging.html" class="industry-card">
-          <div class="industry-img-box"><img src="/assets/images/industries/retail-shopping.webp" alt="Retail and D-Cut Shopping Bags" width="370" height="265" loading="lazy" decoding="async"><div class="industry-overlay">View Solutions</div></div>
-          <div class="industry-info">
+        <a href="/industries/retail-shopping-packaging.html" class="industry-split-card">
+          <div class="industry-split-img"><img src="/assets/images/industries/retail-shopping.webp" alt="Retail and D-Cut Shopping Bags" width="370" height="265" loading="lazy" decoding="async"></div>
+          <div class="industry-split-body">
             <h3>Retail &amp; Branded Shopping</h3>
             <p>Reusable BOPP laminated D-cut bags with photographic printing for supermarkets, apparel chains, and events.</p>
-            <span class="ind-link">Explore Specifications &rarr;</span>
+            <span class="industry-split-link">Explore Specifications &rarr;</span>
           </div>
         </a>
       </div>
