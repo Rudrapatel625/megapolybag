@@ -1,0 +1,46 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "megapolybag.in" }],
+      "destination": "https://www.megapolybag.in/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "megapolybag.in" }],
+      "destination": "https://www.megapolybag.in/:path*",
+      "permanent": true
+    },
+    { "source": "/pp-cement-bags.html", "destination": "/products/pp-cement-bags.html", "permanent": true },
+    { "source": "/fertilizer-bags.html", "destination": "/products/fertilizer-bags.html", "permanent": true },
+    { "source": "/bopp-rice-bags.html", "destination": "/products/bopp-rice-bags.html", "permanent": true },
+    { "source": "/seed-bags.html", "destination": "/products/seed-bags.html", "permanent": true },
+    { "source": "/cattle-feed-bags.html", "destination": "/products/cattle-feed-bags.html", "permanent": true },
+    { "source": "/fancy-bopp-dcut-bags.html", "destination": "/products/fancy-bopp-dcut-bags.html", "permanent": true },
+    { "source": "/pp-sand-bags.html", "destination": "/products/pp-sand-bags.html", "permanent": true },
+    { "source": "/transparent-food-pp-bags.html", "destination": "/products/transparent-food-pp-bags.html", "permanent": true },
+    { "source": "/blog.html", "destination": "/blog/", "permanent": true },
+    { "source": "/blog-quality.html", "destination": "/blog/", "permanent": true },
+    { "source": "/buying-guide.html", "destination": "/blog/pp-woven-bag-buyers-guide.html", "permanent": true },
+    { "source": "/manufacturing-guide.html", "destination": "/blog/pp-bag-manufacturing-process.html", "permanent": true },
+    { "source": "/process-guide.html", "destination": "/blog/pp-bag-manufacturing-process.html", "permanent": true },
+    { "source": "/post-1.html", "destination": "/blog/why-bopp-bags-for-agriculture.html", "permanent": true },
+    { "source": "/post-2.html", "destination": "/blog/pp-woven-vs-bopp-bags.html", "permanent": true },
+    { "source": "/post-3.html", "destination": "/blog/5-mistakes-buying-pp-bags.html", "permanent": true },
+    { "source": "/post-4.html", "destination": "/blog/how-to-store-pp-woven-bags.html", "permanent": true },
+    { "source": "/post-5.html", "destination": "/blog/packaging-branding-cost-or-investment.html", "permanent": true },
+    { "source": "/post-6.html", "destination": "/blog/how-to-check-pp-bag-quality.html", "permanent": true },
+    { "source": "/google4c24c3c42c16d2fe.html.html", "destination": "/google4c24c3c42c16d2fe.html", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/components/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }]
+    }
+  ]
+}
