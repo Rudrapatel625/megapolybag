@@ -331,27 +331,58 @@ img {
 }
 
 @media (max-width: 640px) {
+  .product-hero-section {
+    padding: 22px 14px;
+    gap: 18px;
+  }
+
   .product-title {
-    font-size: 25px;
+    font-size: 24px;
   }
 
   .info-label {
-    width: 125px;
-    min-width: 125px;
-    padding: 10px 12px;
+    width: 118px;
+    min-width: 118px;
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+
+  .info-value {
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+
+  .product-btns a {
+    width: 100%;
+    justify-content: center;
   }
 
   .product-details-section,
   .related-products {
-    padding: 34px 16px;
+    padding: 28px 14px;
   }
 
   .detail-block {
-    padding: 20px 16px;
+    padding: 18px 14px;
+    margin-bottom: 16px;
   }
 
-  .application-grid,
-  .related-grid {
+  .application-grid {
     grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .related-card img {
+    height: 115px;
+  }
+
+  .related-card span {
+    padding: 9px;
+    font-size: 12.5px;
   }
 }

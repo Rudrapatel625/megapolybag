@@ -1390,6 +1390,41 @@ button:focus-visible {
 }
 
 /* ================================================ */
+/* BACK TO TOP BUTTON                               */
+/* ================================================ */
+
+.back-to-top {
+  display: none;
+  position: fixed;
+  bottom: 92px;
+  right: 22px;
+  z-index: 9998;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--mp-primary);
+  color: var(--mp-accent-bright);
+  border: 1.5px solid var(--mp-accent);
+  font-size: 19px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(11, 37, 69, 0.28);
+  transition: opacity 0.25s, transform 0.2s;
+  align-items: center;
+  justify-content: center;
+}
+
+.back-to-top.visible {
+  display: flex;
+}
+
+.back-to-top:hover {
+  background: var(--mp-accent);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* ================================================ */
 /* RESPONSIVE                                       */
 /* ================================================ */
 
@@ -1433,26 +1468,105 @@ button:focus-visible {
   }
 
   .header-inner {
-    height: 62px;
-    padding: 0 16px;
+    height: 60px;
+    padding: 0 14px;
   }
 }
 
 @media (max-width: 640px) {
+  .back-to-top {
+    right: auto;
+    left: 14px;
+    bottom: 16px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 17px;
+  }
+
+  .section-heading {
+    margin-bottom: 24px;
+  }
+
+  .section-heading h2 {
+    font-size: 23px;
+    line-height: 1.25;
+  }
+
+  .section-heading p {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
   .split-hero {
-    padding: 36px 16px 44px;
+    padding: 24px 14px 28px;
+  }
+
+  .split-hero-inner {
+    gap: 22px;
+  }
+
+  .hero-eyebrow {
+    font-size: 10.5px;
+    padding: 5px 10px;
+    margin-bottom: 12px;
   }
 
   .split-hero-copy h1 {
-    font-size: 28px;
+    font-size: 25px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+  }
+
+  .hero-lead {
+    font-size: 13.5px;
+    line-height: 1.55;
+    margin-bottom: 16px;
+  }
+
+  .hero-action-row {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .hero-action-row a {
+    width: 100%;
+    padding: 12px 16px;
   }
 
   .hero-metrics-inline {
     grid-template-columns: repeat(2, 1fr);
+    gap: 10px 14px;
+    padding-top: 16px;
+  }
+
+  .hero-metric strong {
+    font-size: 17px;
+  }
+
+  .hero-metric span {
+    font-size: 11px;
+  }
+
+  .hero-showcase-card {
+    padding: 12px;
+    border-radius: 12px;
   }
 
   .slide img {
-    height: 240px;
+    height: 195px;
+  }
+
+  .slide-title {
+    font-size: 14px;
+  }
+
+  .slide-hint {
+    font-size: 11px;
+  }
+
+  .hero-thumb-btn img {
+    height: 38px;
   }
 
   .products-section,
@@ -1460,25 +1574,257 @@ button:focus-visible {
   .industries-section,
   .blog-preview-section,
   .faq-section {
-    padding: 46px 16px;
+    padding: 36px 14px;
   }
 
-  .product-grid,
-  .industry-split-card,
-  .blog-compact-card {
+  .section-header-split {
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+
+  .filter-pills {
+    gap: 6px;
+  }
+
+  .filter-pill {
+    padding: 7px 12px;
+    font-size: 12px;
+  }
+
+  /* Compact 2-Column Mobile Product Catalog Grid */
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .product-img-box img {
+    height: 125px;
+  }
+
+  .product-badge {
+    top: 7px;
+    left: 7px;
+    font-size: 9.5px;
+    padding: 3px 8px;
+  }
+
+  .product-info {
+    padding: 11px;
+  }
+
+  .product-info h3 {
+    font-size: 13.5px;
+    line-height: 1.3;
+    margin-bottom: 5px;
+  }
+
+  .product-info p {
+    font-size: 11.5px;
+    line-height: 1.45;
+    margin-bottom: 8px;
+    flex: 0 0 auto;
+    max-height: 2.95em;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .product-tags {
+    display: none;
+  }
+
+  .product-card-footer,
+  .product-card-action {
+    font-size: 11px;
+    padding-top: 8px;
+  }
+
+  .products-cta {
+    margin-top: 24px;
+  }
+
+  .btn-view-all-products {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+
+  /* Compact Mobile Factory Video & 2x2 Pipeline */
+  .factory-showcase-grid {
+    gap: 18px;
+  }
+
+  .factory-video-frame {
+    border-radius: 12px;
+  }
+
+  .factory-video-frame video {
+    aspect-ratio: 16 / 9;
+    max-height: 205px;
+  }
+
+  .factory-video-caption {
+    padding: 9px 14px;
+    font-size: 11.5px;
+    gap: 4px;
+  }
+
+  .factory-video-caption span:first-child {
+    display: none;
+  }
+
+  .process-timeline {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .process-step-card {
     grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 12px;
   }
 
-  .industry-split-img img,
+  .step-num {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .process-step-card h3 {
+    font-size: 13.5px;
+    line-height: 1.3;
+    margin-bottom: 3px;
+  }
+
+  .process-step-card p {
+    font-size: 11.5px;
+    line-height: 1.45;
+  }
+
+  /* Compact Horizontal Split Industry Rows on Mobile */
+  .industry-split-grid {
+    gap: 12px;
+  }
+
+  .industry-split-card {
+    grid-template-columns: 104px 1fr;
+  }
+
+  .industry-split-img img {
+    height: 100%;
+    min-height: 108px;
+  }
+
+  .industry-split-body {
+    padding: 12px 14px;
+  }
+
+  .industry-split-body h3 {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .industry-split-body p {
+    font-size: 12px;
+    line-height: 1.45;
+    margin-bottom: 6px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .industry-split-link {
+    font-size: 11.5px;
+  }
+
+  .industries-cta {
+    padding: 20px 16px;
+    margin-top: 26px;
+    gap: 14px;
+  }
+
+  .industries-cta-text h3 {
+    font-size: 17px;
+  }
+
+  .industries-cta-btns {
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn-industry-wa,
+  .btn-industry-contact {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Compact Editorial Knowledge Hub on Mobile */
+  .blog-editorial-grid {
+    gap: 14px;
+  }
+
+  .blog-featured-card img {
+    height: 175px;
+  }
+
+  .blog-featured-body {
+    padding: 16px;
+  }
+
+  .blog-featured-body h3 {
+    font-size: 17px;
+  }
+
+  .blog-compact-card {
+    grid-template-columns: 100px 1fr;
+  }
+
   .blog-compact-card img {
-    height: 185px;
+    height: 100%;
+    min-height: 104px;
+  }
+
+  .blog-compact-body {
+    padding: 12px 13px;
+  }
+
+  .blog-compact-body h3 {
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+
+  .blog-compact-body p {
+    font-size: 12px;
+    line-height: 1.45;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .blog-preview-cta {
+    margin-top: 24px;
+  }
+
+  /* Compact FAQ on Mobile */
+  .faq-split-container {
+    gap: 22px;
+  }
+
+  .faq-intro-sticky h2 {
+    font-size: 23px;
+  }
+
+  .faq-question {
+    padding: 14px 16px;
+    font-size: 14px;
   }
 
   .breadcrumb {
-    padding: 10px 16px;
-  }
-
-  main {
-    padding-bottom: 70px;
+    padding: 10px 14px;
   }
 }
